@@ -1,0 +1,19 @@
+{% extends "layout.html" %}
+
+{% block main %}
+<h2>Countries I Want to Visit</h2>
+
+<ul>
+    {% for c in countries %}
+        <li>
+    {{ c.country }} —
+    {% if c.visited == "yes" %}
+        ✅ Visited
+    {% else %}
+        🌍 Not Visited Yet
+    {% endif %}
+</li>
+
+    {% endfor %}
+</ul>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Quoted
+{% endblock %}
+
+{% block main %}
+    <h3>{{ quote.name }} ({{ quote.symbol }})</h3>
+    <p>Current price: {{ quote.price | usd }}</p>
+{% endblock %}

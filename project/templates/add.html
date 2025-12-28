@@ -1,0 +1,14 @@
+{% extends "layout.html" %}
+
+{% block main %}
+<h2>Add a Country</h2>
+
+<form action="/add" method="post">
+    <input name="country" placeholder="Country name">
+    <select name="visited">
+        <option value="no">Not Visited</option>
+        <option value="yes">Visited</option>
+    </select>
+    <button type="submit">Add</button>
+</form>
+{% endblock %}
